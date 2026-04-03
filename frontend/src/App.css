@@ -1,0 +1,119 @@
+/*body{
+  background: linear-gradient(to right,#43cea2,#185a9d);
+  font-family: Arial;
+}
+
+.container{
+  text-align: center;
+  margin-top: 60px;
+  color: white;
+}
+
+img{
+  width: 220px;
+  margin: 20px;
+  border-radius: 12px;
+  border: 3px solid white;
+}
+
+button{
+  padding: 12px 25px;
+  background: #ffe066;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  min-height: 100vh;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Card */
+.container{
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px 50px;
+  border-radius: 20px;
+  text-align: center;
+  width: 400px;
+  color: white;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Title */
+.container h1{
+  margin-bottom: 25px;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+/* File Input */
+input[type="file"]{
+  margin: 15px 0;
+  background: white;
+  padding: 6px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+/* Preview Image */
+img{
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 20px 0;
+  border: 3px solid white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Button */
+button{
+  background: linear-gradient(to right, #ffe259, #ffa751);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+button:hover{
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Result Text */
+h2{
+  margin-top: 20px;
+  color: #ffe259;
+  font-size: 22px;
+  text-transform: capitalize;
+}
+
+/* Animation */
+@keyframes fadeIn{
+  from{
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
